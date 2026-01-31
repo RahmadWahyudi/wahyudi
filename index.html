@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Toko Motor Premium</title>
+
+<style>
+
+/* ===== GLOBAL ===== */
+
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:
+        linear-gradient(rgba(10,8,8,0.8), rgba(0,0,0,0.6)),
+        url("https://2.bp.blogspot.com/-LFJbD_oajm0/UxVtru7Hb8I/AAAAAAAAKsw/Cw_6E9rixsc/s1600/Alam01.jpg");
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+/* ===== HEADER ===== */
+
+.header{
+    background:#111;
+    color:rgb(38,15,172);
+    padding:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.nav-menu{
+    list-style:none;
+    display:flex;
+    gap:20px;
+}
+
+.nav-menu a{
+    color:white;
+    text-decoration:none;
+}
+
+/* ===== WELCOME ===== */
+
+.welcome-box{
+    text-align:center;
+    margin:20px;
+    overflow:hidden;
+}
+
+.welcome-text{
+    display:inline-block;
+    color:#00ff6a;
+    font-size:28px;
+    font-weight:bold;
+    animation: jalan 10s linear infinite, glow 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes jalan{
+    from{transform:translateX(100%);}
+    to{transform:translateX(-100%);}
+}
+
+@keyframes glow{
+    from{text-shadow:0 0 5px #00ff6a;}
+    to{text-shadow:0 0 15px #00ff6a;}
+}
+
+/* ===== SLOGAN ===== */
+
+.slogan-box{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.slogan-text{
+    color:#ffd700;
+    font-size:22px;
+    font-weight:bold;
+    animation: fadeMove 3s ease-in-out infinite;
+}
+
+@keyframes fadeMove{
+    0%{opacity:0; transform:translateY(10px);}
+    50%{opacity:1; transform:translateY(0);}
+    100%{opacity:0; transform:translateY(-10px);}
+}
+
+/* ===== CONTAINER ===== */
+
+.container{
+    padding:40px;
+    background:rgba(2,2,5,0.95);
+    border-radius:20px;
+    margin:40px;
+}
+
+/* ===== PRODUK ===== */
+
+.produk-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.produk-item{
+    background:rgb(42,11,196);
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.3);
+    position:relative;
+    transition:.3s;
+    overflow:hidden;
+}
+
+.produk-item:hover{
+    transform:translateY(-6px);
+}
+
+.produk-item img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    animation: zoompelan 8s ease-in-out infinite;
+}
+
+@keyframes zoompelan{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.08);}
+    100%{transform:scale(1);}
+}
+
+.diskon{
+    position:absolute;
+    top:10px;
+    left:10px;
+    background:red;
+    color:white;
+    padding:6px 12px;
+    border-radius:20px;
+}
+
+.harga-asli{
+    text-decoration:line-through;
+    color:#ddd;
+}
+
+.harga-diskon{
+    color:#ff4b4b;
+    font-weight:bold;
+}
+
+/* ===== BUTTON ===== */
+
+button{
+    margin:15px;
+    width:calc(100% - 30px);
+    padding:10px;
+    background:#06be2df6;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+/* ===== FORM ===== */
+
+.form-box{
+    background:#0d0d2b;
+    padding:30px;
+    border-radius:15px;
+    margin-top:50px;
+    color:white;
+}
+
+.form-box h2{
+    text-align:center;
+    color:#00ff6a;
+    margin-bottom:20px;
+}
+
+.form-box input,
+.form-box select{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border-radius:8px;
+    border:none;
+}
+
+.form-box button{
+    background:#ffd700;
+    color:black;
+    font-weight:bold;
+}
+
+/* ===== FOOTER ===== */
+
+.footer{
+    background:#111;
+    color:rgb(22,67,203);
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header class="header">
+    <h1>Rahmad Wahyudi</h1>
+    <ul class="nav-menu">
+        <li><a href="#">Beranda</a></li>
+        <li><a href="#">Produk</a></li>
+        <li><a href="#">Keranjang</a></li>
+    </ul>
+</header>
+
+<div class="welcome-box">
+    <div class="welcome-text">
+        👋 Selamat Datang di Toko Online Saya — Motor Premium Harga Terbaik!
+    </div>
+</div>
+
+<div class="slogan-box">
+    <div class="slogan-text">
+        ⭐ Temukan Motor Sport Berkualitas di Toko Kami ⭐
+    </div>
+</div>
+
+<div class="container">
+
+<div class="produk-grid">
+
+<div class="produk-item">
+    <span class="diskon">10%</span>
+    <img src="https://i.ytimg.com/vi/vcWFZXHYJ7I/maxresdefault.jpg">
+    <h3>KLX230SM</h3>
+    <p class="harga-asli">Rp 59.000.000</p>
+    <p class="harga-diskon">Rp 57.000.000</p>
+    <button>Beli</button>
+</div>
+
+<div class="produk-item">
+    <span class="diskon">5%</span>
+    <img src="https://i.ytimg.com/vi/ow0yYqqUD3Y/maxresdefault.jpg">
+    <h3>Ninja RR Old</h3>
+    <p class="harga-asli">Rp 45.000.000</p>
+    <p class="harga-diskon">Rp 40.000.000</p>
+    <button>Beli</button>
+</div>
+
+<div class="produk-item">
+    <span class="diskon">7%</span>
+    <img src="https://gaadiwaadi.com/wp-content/uploads/2016/10/2017-Kawasaki-Ninja-H2.jpg">
+    <h3>Ninja H2</h3>
+    <p class="harga-asli">Rp 873.000.000</p>
+    <p class="harga-diskon">Rp 870.740.000</p>
+    <button>Beli</button>
+</div>
+
+<div class="produk-item">
+    <span class="diskon">8%</span>
+    <img src="https://i.pinimg.com/originals/bf/c1/fd/bfc1fd65e5e1b0b1dc26e0111ebe9585.jpg">
+    <h3>Ducati</h3>
+    <p class="harga-asli">Rp 988.009.000</p>
+    <p class="harga-diskon">Rp 988.000.000</p>
+    <button>Beli</button>
+</div>
+
+<div class="produk-item">
+    <span class="diskon">12%</span>
+    <img src="https://www.mototechindia.com/wp-content/uploads/2021/01/kawasaki-ninja-zx-25r.jpg">
+    <h3>ZX-25R</h3>
+    <p class="harga-asli">Rp 123.000.000</p>
+    <p class="harga-diskon">Rp 108.240.000</p>
+    <button>Beli</button>
+</div>
+
+</div>
+
+<!-- FORM -->
+
+<div class="form-box">
+<h2>Form Pembelian Sepeda Motor</h2>
+
+<form>
+    <input type="text" placeholder="Nama Lengkap" required>
+    <input type="email" placeholder="Email" required>
+    <input type="tel" placeholder="No Telepon / WhatsApp" required>
+
+    <select required>
+        <option value="">Pilih Motor</option>
+        <option>KLX230SM</option>
+        <option>Ninja RR Old</option>
+        <option>Ninja H2</option>
+        <option>Ducati</option>
+        <option>ZX-25R</option>
+    </select>
+
+    <button type="submit">Kirim Pesanan</button>
+</form>
+</div>
+
+</div>
+
+<footer class="footer">
+<p>© 2026 Rahmad Wahyudi</p>
+<p>📞 081353830708</p>
+<p>📍 Jl. Bandar Meriah</p>
+</footer>
+
+</body>
+</html>
